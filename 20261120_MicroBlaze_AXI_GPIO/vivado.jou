@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Nov 23 16:38:02 2026
+# Process ID: 18268
+# Current directory: D:/LeeSH/RTL/20261120_MicroBlaze_AXI_GPIO
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent12264 D:\LeeSH\RTL\20261120_MicroBlaze_AXI_GPIO\20261120_MicroBlaze_AXI_GPIO.xpr
+# Log file: D:/LeeSH/RTL/20261120_MicroBlaze_AXI_GPIO/vivado.log
+# Journal file: D:/LeeSH/RTL/20261120_MicroBlaze_AXI_GPIO\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/LeeSH/RTL/20261120_MicroBlaze_AXI_GPIO/20261120_MicroBlaze_AXI_GPIO.xpr
+update_compile_order -fileset sources_1

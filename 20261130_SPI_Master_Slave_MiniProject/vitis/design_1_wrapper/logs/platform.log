@@ -1,0 +1,1149 @@
+TRACE::2026-11-30.12:30:40::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:40::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:40::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:44::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:44::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:44::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:44::SCWPlatform::Do not have an existing db opened. 
+TRACE::2026-11-30.12:30:48::SCWPlatform::Opened new HwDB with name design_1_wrapper
+TRACE::2026-11-30.12:30:48::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"cmd",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/output/spi_master_mb.xsa",
+	"platIntHandOff":	"<platformDir>/hw/spi_master_mb.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	""
+}
+TRACE::2026-11-30.12:30:48::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"cmd",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/output/spi_master_mb.xsa",
+	"platIntHandOff":	"<platformDir>/hw/spi_master_mb.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"design_1_wrapper",
+	"systems":	[{
+			"systemName":	"design_1_wrapper",
+			"systemDesc":	"design_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"design_1_wrapper"
+		}]
+}
+TRACE::2026-11-30.12:30:48::SCWPlatform::Boot application domains not present, creating them
+TRACE::2026-11-30.12:30:48::SCWPlatform::Pure FPGA device, no boot application will be created.
+TRACE::2026-11-30.12:30:48::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"cmd",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/output/spi_master_mb.xsa",
+	"platIntHandOff":	"<platformDir>/hw/spi_master_mb.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"design_1_wrapper",
+	"systems":	[{
+			"systemName":	"design_1_wrapper",
+			"systemDesc":	"design_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"design_1_wrapper"
+		}]
+}
+TRACE::2026-11-30.12:30:48::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:48::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:48::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:48::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:48::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:48::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:48::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:48::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:48::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:48::SCWDomain::checking for install qemu data   : 
+TRACE::2026-11-30.12:30:48::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:48::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:48::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:48::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:48::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:48::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:48::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:48::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:48::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:48::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:48::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:48::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:48::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:48::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:48::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:48::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:48::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:48::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:48::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:48::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:48::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:48::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:48::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:48::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:48::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:48::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:48::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:48::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:48::SCWMssOS::DEBUG:  swdes dump  
+TRACE::2026-11-30.12:30:48::SCWMssOS::No sw design opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:48::SCWMssOS::mss does not exists at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:48::SCWMssOS::Creating sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:48::SCWMssOS::Adding the swdes entry, created swdb D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss with des name D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:48::SCWMssOS::updating the scw layer changes to swdes at   D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:48::SCWMssOS::Writing mss at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:48::SCWMssOS::Completed writing the mss file at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp
+TRACE::2026-11-30.12:30:48::SCWMssOS::Picking up changes from newly written mss file into SCW Layer. 
+TRACE::2026-11-30.12:30:48::SCWMssOS::Updated the changes from newly written mss file into SCW Layer. 
+TRACE::2026-11-30.12:30:48::SCWMssOS::Completed writing the mss file at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp
+TRACE::2026-11-30.12:30:48::SCWMssOS::Forcing BSP Sources regeneration.
+TRACE::2026-11-30.12:30:50::SCWMssOS::Saving the mss changes D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:50::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2026-11-30.12:30:50::SCWMssOS::Running validate of swdbs.
+KEYINFO::2026-11-30.12:30:50::SCWMssOS::Could not open the swdb for D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+KEYINFO::2026-11-30.12:30:50::SCWMssOS::Could not open the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+ERROR: [Hsi 55-1558] Software Design D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss is not found
+
+TRACE::2026-11-30.12:30:50::SCWMssOS::Cleared the swdb table entry
+TRACE::2026-11-30.12:30:50::SCWMssOS::Adding the swdes entry, mss present, able to open swdb D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss with des name system
+TRACE::2026-11-30.12:30:50::SCWMssOS::Writing the mss file completed D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:50::SCWMssOS::Commit changes completed.
+TRACE::2026-11-30.12:30:50::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:50::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:50::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:50::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:50::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:50::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:50::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:50::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:50::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:50::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:50::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:50::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:50::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:50::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:50::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:50::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:50::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:50::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:50::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:50::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:50::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:50::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:50::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:50::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:50::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"cmd",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/output/spi_master_mb.xsa",
+	"platIntHandOff":	"<platformDir>/hw/spi_master_mb.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"design_1_wrapper",
+	"systems":	[{
+			"systemName":	"design_1_wrapper",
+			"systemDesc":	"design_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"design_1_wrapper",
+			"sysActiveDom":	"standalone_domain",
+			"sysDefaultDom":	"standalone_domain",
+			"domains":	[{
+					"domainName":	"standalone_domain",
+					"domainDispName":	"standalone_domain",
+					"domainDesc":	"standalone_domain",
+					"processors":	"microblaze_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.3",
+					"mssFile":	"",
+					"md5Digest":	"23a495ee641f628ff7acfab9af58e994",
+					"compatibleApp":	"",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+LOG::2026-11-30.12:30:50::SCWPlatform::Started generating the artifacts platform design_1_wrapper
+TRACE::2026-11-30.12:30:50::SCWPlatform::Sanity checking of platform is completed
+LOG::2026-11-30.12:30:50::SCWPlatform::Started generating the artifacts for system configuration design_1_wrapper
+LOG::2026-11-30.12:30:50::SCWSystem::Checking the domain standalone_domain
+LOG::2026-11-30.12:30:50::SCWSystem::Not a boot domain 
+LOG::2026-11-30.12:30:50::SCWSystem::Started Processing the domain standalone_domain
+TRACE::2026-11-30.12:30:50::SCWDomain::Generating domain artifcats
+TRACE::2026-11-30.12:30:50::SCWMssOS::Generating standalone artifcats
+TRACE::2026-11-30.12:30:50::SCWMssOS:: Copying the user libraries. 
+TRACE::2026-11-30.12:30:50::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:50::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:50::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:50::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:50::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:50::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:50::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:50::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:50::SCWMssOS::Completed writing the mss file at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp
+TRACE::2026-11-30.12:30:50::SCWMssOS::Mss edits present, copying mssfile into export location D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:50::SCWMssOS::bsp generated is upto date with the mss file. Skipping bsp generation.
+TRACE::2026-11-30.12:30:50::SCWMssOS::BSP is already built. skipping the bsp build ... 
+TRACE::2026-11-30.12:30:50::SCWDomain::Skipping the build for domain :  standalone_domain
+TRACE::2026-11-30.12:30:50::SCWMssOS::skipping the bsp build ... 
+TRACE::2026-11-30.12:30:50::SCWMssOS::Copying to export directory.
+TRACE::2026-11-30.12:30:50::SCWMssOS:: Checking if to create the Supporting Applications
+TRACE::2026-11-30.12:30:50::SCWMssOS:: No Linux domain exists, trying to generate FSBL 
+LOG::2026-11-30.12:30:50::SCWSystem::Completed Processing the domain standalone_domain
+LOG::2026-11-30.12:30:50::SCWSystem::Completed Processing the sysconfig design_1_wrapper
+LOG::2026-11-30.12:30:50::SCWPlatform::Completed generating the artifacts for system configuration design_1_wrapper
+TRACE::2026-11-30.12:30:50::SCWPlatform::Started preparing the platform 
+TRACE::2026-11-30.12:30:50::SCWSystem::Writing the bif file for system config design_1_wrapper
+TRACE::2026-11-30.12:30:50::SCWSystem::dir created 
+TRACE::2026-11-30.12:30:50::SCWSystem::Writing the bif 
+TRACE::2026-11-30.12:30:50::SCWPlatform::Started writing the spfm file 
+TRACE::2026-11-30.12:30:50::SCWPlatform::Started writing the xpfm file 
+TRACE::2026-11-30.12:30:50::SCWPlatform::Completed generating the platform
+TRACE::2026-11-30.12:30:50::SCWMssOS::Saving the mss changes D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:50::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2026-11-30.12:30:50::SCWMssOS::Completed writemss as part of save.
+TRACE::2026-11-30.12:30:50::SCWMssOS::Commit changes completed.
+TRACE::2026-11-30.12:30:50::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:50::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:50::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:50::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:50::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:50::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:50::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:50::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:50::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:50::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:50::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:50::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:50::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:50::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:50::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:50::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:50::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:50::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:50::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:50::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:50::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:50::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:50::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:50::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:50::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:50::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"cmd",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/output/spi_master_mb.xsa",
+	"platIntHandOff":	"<platformDir>/hw/spi_master_mb.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"design_1_wrapper",
+	"systems":	[{
+			"systemName":	"design_1_wrapper",
+			"systemDesc":	"design_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"design_1_wrapper",
+			"sysActiveDom":	"standalone_domain",
+			"sysDefaultDom":	"standalone_domain",
+			"domains":	[{
+					"domainName":	"standalone_domain",
+					"domainDispName":	"standalone_domain",
+					"domainDesc":	"standalone_domain",
+					"processors":	"microblaze_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.3",
+					"mssFile":	"",
+					"md5Digest":	"23a495ee641f628ff7acfab9af58e994",
+					"compatibleApp":	"",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+KEYINFO::2026-11-30.12:30:50::SCWPlatform::updated the xpfm file.
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:59::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:59::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::Saving the mss changes D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2026-11-30.12:30:59::SCWMssOS::Completed writemss as part of save.
+TRACE::2026-11-30.12:30:59::SCWMssOS::Commit changes completed.
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:59::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:59::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:59::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:59::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:59::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:59::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"cmd",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/output/spi_master_mb.xsa",
+	"platIntHandOff":	"<platformDir>/hw/spi_master_mb.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"design_1_wrapper",
+	"systems":	[{
+			"systemName":	"design_1_wrapper",
+			"systemDesc":	"design_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"design_1_wrapper",
+			"sysActiveDom":	"standalone_domain",
+			"sysDefaultDom":	"standalone_domain",
+			"domains":	[{
+					"domainName":	"standalone_domain",
+					"domainDispName":	"standalone_domain",
+					"domainDesc":	"standalone_domain",
+					"processors":	"microblaze_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.3",
+					"mssFile":	"",
+					"md5Digest":	"23a495ee641f628ff7acfab9af58e994",
+					"compatibleApp":	"",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:59::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:59::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:59::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:59::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:59::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:59::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::Saving the mss changes D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2026-11-30.12:30:59::SCWMssOS::Completed writemss as part of save.
+TRACE::2026-11-30.12:30:59::SCWMssOS::Commit changes completed.
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:59::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:59::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:59::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:59::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:59::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:59::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"cmd",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/output/spi_master_mb.xsa",
+	"platIntHandOff":	"<platformDir>/hw/spi_master_mb.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"design_1_wrapper",
+	"systems":	[{
+			"systemName":	"design_1_wrapper",
+			"systemDesc":	"design_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"design_1_wrapper",
+			"sysActiveDom":	"standalone_domain",
+			"sysDefaultDom":	"standalone_domain",
+			"domains":	[{
+					"domainName":	"standalone_domain",
+					"domainDispName":	"standalone on microblaze_0",
+					"domainDesc":	"standalone_domain",
+					"processors":	"microblaze_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.3",
+					"mssFile":	"",
+					"md5Digest":	"23a495ee641f628ff7acfab9af58e994",
+					"compatibleApp":	"",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+TRACE::2026-11-30.12:30:59::SCWMssOS::Saving the mss changes D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2026-11-30.12:30:59::SCWMssOS::Completed writemss as part of save.
+TRACE::2026-11-30.12:30:59::SCWMssOS::Commit changes completed.
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:59::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:59::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:59::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:59::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:59::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:59::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"cmd",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/output/spi_master_mb.xsa",
+	"platIntHandOff":	"<platformDir>/hw/spi_master_mb.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"design_1_wrapper",
+	"systems":	[{
+			"systemName":	"design_1_wrapper",
+			"systemDesc":	"design_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"design_1_wrapper",
+			"sysActiveDom":	"standalone_domain",
+			"sysDefaultDom":	"standalone_domain",
+			"domains":	[{
+					"domainName":	"standalone_domain",
+					"domainDispName":	"standalone on microblaze_0",
+					"domainDesc":	"standalone_domain",
+					"processors":	"microblaze_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.3",
+					"mssFile":	"",
+					"md5Digest":	"23a495ee641f628ff7acfab9af58e994",
+					"compatibleApp":	"",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+LOG::2026-11-30.12:30:59::SCWPlatform::Started generating the artifacts platform design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Sanity checking of platform is completed
+LOG::2026-11-30.12:30:59::SCWPlatform::Started generating the artifacts for system configuration design_1_wrapper
+LOG::2026-11-30.12:30:59::SCWSystem::Checking the domain standalone_domain
+LOG::2026-11-30.12:30:59::SCWSystem::Not a boot domain 
+LOG::2026-11-30.12:30:59::SCWSystem::Started Processing the domain standalone_domain
+TRACE::2026-11-30.12:30:59::SCWDomain::Generating domain artifcats
+TRACE::2026-11-30.12:30:59::SCWMssOS::Generating standalone artifcats
+TRACE::2026-11-30.12:30:59::SCWMssOS:: Copying the user libraries. 
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:30:59::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:30:59::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:30:59::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:30:59::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:30:59::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::Completed writing the mss file at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp
+TRACE::2026-11-30.12:30:59::SCWMssOS::Mss edits present, copying mssfile into export location D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:30:59::SCWMssOS::bsp generated is upto date with the mss file. Skipping bsp generation.
+TRACE::2026-11-30.12:30:59::SCWMssOS::BSP is already built. skipping the bsp build ... 
+TRACE::2026-11-30.12:30:59::SCWDomain::Building the domain as part of full build :  standalone_domain
+TRACE::2026-11-30.12:30:59::SCWMssOS::doing bsp build ... 
+TRACE::2026-11-30.12:30:59::SCWMssOS::System Command Ran  D: & cd  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp & make 
+TRACE::2026-11-30.12:30:59::SCWMssOS::make --no-print-directory seq_libs
+
+TRACE::2026-11-30.12:30:59::SCWMssOS::"Running Make include in microblaze_0/libsrc/axi_spi_fnd_ip_v1_0/src"
+
+TRACE::2026-11-30.12:30:59::SCWMssOS::make -C microblaze_0/libsrc/axi_spi_fnd_ip_v1_0/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar
+TRACE::2026-11-30.12:30:59::SCWMssOS::" "COMPILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-secti
+TRACE::2026-11-30.12:30:59::SCWMssOS::ons -Wall -Wextra"
+
+TRACE::2026-11-30.12:31:00::SCWMssOS::"Running Make include in microblaze_0/libsrc/bram_v4_5/src"
+
+TRACE::2026-11-30.12:31:00::SCWMssOS::make -C microblaze_0/libsrc/bram_v4_5/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILE
+TRACE::2026-11-30.12:31:00::SCWMssOS::R_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall 
+TRACE::2026-11-30.12:31:00::SCWMssOS::-Wextra"
+
+TRACE::2026-11-30.12:31:00::SCWMssOS::"Running Make include in microblaze_0/libsrc/cpu_v2_12/src"
+
+TRACE::2026-11-30.12:31:00::SCWMssOS::make -C microblaze_0/libsrc/cpu_v2_12/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILE
+TRACE::2026-11-30.12:31:00::SCWMssOS::R_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall 
+TRACE::2026-11-30.12:31:00::SCWMssOS::-Wextra"
+
+TRACE::2026-11-30.12:31:00::SCWMssOS::"Running Make include in microblaze_0/libsrc/gpio_v4_7/src"
+
+TRACE::2026-11-30.12:31:00::SCWMssOS::make -C microblaze_0/libsrc/gpio_v4_7/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILE
+TRACE::2026-11-30.12:31:00::SCWMssOS::R_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall 
+TRACE::2026-11-30.12:31:00::SCWMssOS::-Wextra"
+
+TRACE::2026-11-30.12:31:00::SCWMssOS::"Running Make include in microblaze_0/libsrc/standalone_v7_3/src"
+
+TRACE::2026-11-30.12:31:00::SCWMssOS::make -C microblaze_0/libsrc/standalone_v7_3/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "C
+TRACE::2026-11-30.12:31:00::SCWMssOS::OMPILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections 
+TRACE::2026-11-30.12:31:00::SCWMssOS::-Wall -Wextra"
+
+TRACE::2026-11-30.12:31:01::SCWMssOS::"Running Make include in microblaze_0/libsrc/uartlite_v3_5/src"
+
+TRACE::2026-11-30.12:31:01::SCWMssOS::make -C microblaze_0/libsrc/uartlite_v3_5/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COM
+TRACE::2026-11-30.12:31:01::SCWMssOS::PILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -W
+TRACE::2026-11-30.12:31:01::SCWMssOS::all -Wextra"
+
+TRACE::2026-11-30.12:31:01::SCWMssOS::"Running Make libs in microblaze_0/libsrc/axi_spi_fnd_ip_v1_0/src"
+
+TRACE::2026-11-30.12:31:01::SCWMssOS::make -C microblaze_0/libsrc/axi_spi_fnd_ip_v1_0/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "
+TRACE::2026-11-30.12:31:01::SCWMssOS::COMPILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections
+TRACE::2026-11-30.12:31:01::SCWMssOS:: -Wall -Wextra"
+
+TRACE::2026-11-30.12:31:01::SCWMssOS::"Compiling axi_spi_fnd_ip..."
+
+TRACE::2026-11-30.12:31:03::SCWMssOS::'Finished building libraries sequentially.'
+
+TRACE::2026-11-30.12:31:03::SCWMssOS::make -j --no-print-directory par_libs
+
+TRACE::2026-11-30.12:31:03::SCWMssOS::"Running Make include in microblaze_0/libsrc/axi_spi_fnd_ip_v1_0/src"
+
+TRACE::2026-11-30.12:31:03::SCWMssOS::make -C microblaze_0/libsrc/axi_spi_fnd_ip_v1_0/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar
+TRACE::2026-11-30.12:31:03::SCWMssOS::" "COMPILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-secti
+TRACE::2026-11-30.12:31:03::SCWMssOS::ons -Wall -Wextra"
+
+TRACE::2026-11-30.12:31:03::SCWMssOS::"Running Make include in microblaze_0/libsrc/bram_v4_5/src"
+
+TRACE::2026-11-30.12:31:03::SCWMssOS::make -C microblaze_0/libsrc/bram_v4_5/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILE
+TRACE::2026-11-30.12:31:03::SCWMssOS::R_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall 
+TRACE::2026-11-30.12:31:03::SCWMssOS::-Wextra"
+
+TRACE::2026-11-30.12:31:03::SCWMssOS::"Running Make include in microblaze_0/libsrc/cpu_v2_12/src"
+
+TRACE::2026-11-30.12:31:03::SCWMssOS::make -C microblaze_0/libsrc/cpu_v2_12/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILE
+TRACE::2026-11-30.12:31:03::SCWMssOS::R_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall 
+TRACE::2026-11-30.12:31:03::SCWMssOS::-Wextra"
+
+TRACE::2026-11-30.12:31:03::SCWMssOS::"Running Make include in microblaze_0/libsrc/gpio_v4_7/src"
+
+TRACE::2026-11-30.12:31:03::SCWMssOS::make -C microblaze_0/libsrc/gpio_v4_7/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILE
+TRACE::2026-11-30.12:31:03::SCWMssOS::R_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall 
+TRACE::2026-11-30.12:31:03::SCWMssOS::-Wextra"
+
+TRACE::2026-11-30.12:31:03::SCWMssOS::"Running Make include in microblaze_0/libsrc/standalone_v7_3/src"
+
+TRACE::2026-11-30.12:31:03::SCWMssOS::make -C microblaze_0/libsrc/standalone_v7_3/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "C
+TRACE::2026-11-30.12:31:03::SCWMssOS::OMPILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections 
+TRACE::2026-11-30.12:31:03::SCWMssOS::-Wall -Wextra"
+
+TRACE::2026-11-30.12:31:03::SCWMssOS::"Running Make include in microblaze_0/libsrc/uartlite_v3_5/src"
+
+TRACE::2026-11-30.12:31:03::SCWMssOS::make -C microblaze_0/libsrc/uartlite_v3_5/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COM
+TRACE::2026-11-30.12:31:03::SCWMssOS::PILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -W
+TRACE::2026-11-30.12:31:03::SCWMssOS::all -Wextra"
+
+TRACE::2026-11-30.12:31:04::SCWMssOS::"Running Make libs in microblaze_0/libsrc/bram_v4_5/src"
+
+TRACE::2026-11-30.12:31:04::SCWMssOS::make -C microblaze_0/libsrc/bram_v4_5/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILER_F
+TRACE::2026-11-30.12:31:04::SCWMssOS::LAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall -We
+TRACE::2026-11-30.12:31:04::SCWMssOS::xtra"
+
+TRACE::2026-11-30.12:31:04::SCWMssOS::"Running Make libs in microblaze_0/libsrc/cpu_v2_12/src"
+
+TRACE::2026-11-30.12:31:04::SCWMssOS::make -C microblaze_0/libsrc/cpu_v2_12/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILER_F
+TRACE::2026-11-30.12:31:04::SCWMssOS::LAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall -We
+TRACE::2026-11-30.12:31:04::SCWMssOS::xtra"
+
+TRACE::2026-11-30.12:31:04::SCWMssOS::"Running Make libs in microblaze_0/libsrc/gpio_v4_7/src"
+
+TRACE::2026-11-30.12:31:04::SCWMssOS::make -C microblaze_0/libsrc/gpio_v4_7/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILER_F
+TRACE::2026-11-30.12:31:04::SCWMssOS::LAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall -We
+TRACE::2026-11-30.12:31:04::SCWMssOS::xtra"
+
+TRACE::2026-11-30.12:31:04::SCWMssOS::"Running Make libs in microblaze_0/libsrc/standalone_v7_3/src"
+
+TRACE::2026-11-30.12:31:04::SCWMssOS::make -C microblaze_0/libsrc/standalone_v7_3/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMP
+TRACE::2026-11-30.12:31:04::SCWMssOS::ILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wa
+TRACE::2026-11-30.12:31:04::SCWMssOS::ll -Wextra"
+
+TRACE::2026-11-30.12:31:04::SCWMssOS::"Running Make libs in microblaze_0/libsrc/uartlite_v3_5/src"
+
+TRACE::2026-11-30.12:31:04::SCWMssOS::make -C microblaze_0/libsrc/uartlite_v3_5/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPIL
+TRACE::2026-11-30.12:31:04::SCWMssOS::ER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall
+TRACE::2026-11-30.12:31:04::SCWMssOS:: -Wextra"
+
+TRACE::2026-11-30.12:31:05::SCWMssOS::"DEBUG NON_LTO_OBJECTS is ../../../lib/microblaze_interrupt_handler.o"
+
+TRACE::2026-11-30.12:31:05::SCWMssOS::'Finished building libraries parallelly.'
+
+TRACE::2026-11-30.12:31:05::SCWMssOS::make --no-print-directory archive
+
+TRACE::2026-11-30.12:31:05::SCWMssOS::mb-ar -r  microblaze_0/lib/libxil.a microblaze_0/lib/xplatform_info.o microblaze_0/lib/xuartlite.o microblaze_0/lib/microblaze_
+TRACE::2026-11-30.12:31:05::SCWMssOS::disable_exceptions.o microblaze_0/lib/print.o microblaze_0/lib/_exit.o microblaze_0/lib/xil_testio.o microblaze_0/lib/microblaz
+TRACE::2026-11-30.12:31:05::SCWMssOS::e_disable_dcache.o microblaze_0/lib/microblaze_flush_dcache_range.o microblaze_0/lib/microblaze_flush_cache_ext.o microblaze_0/
+TRACE::2026-11-30.12:31:05::SCWMssOS::lib/xbram_sinit.o microblaze_0/lib/xil_misc_psreset_api.o microblaze_0/lib/xil_cache.o microblaze_0/lib/xil_util.o microblaze_0
+TRACE::2026-11-30.12:31:05::SCWMssOS::/lib/inbyte.o microblaze_0/lib/xuartlite_stats.o microblaze_0/lib/microblaze_exception_handler.o microblaze_0/lib/xbram_g.o mic
+TRACE::2026-11-30.12:31:05::SCWMssOS::roblaze_0/lib/microblaze_scrub.o microblaze_0/lib/microblaze_invalidate_dcache.o microblaze_0/lib/microblaze_disable_interrupts
+TRACE::2026-11-30.12:31:05::SCWMssOS::.o microblaze_0/lib/xbram_selftest.o microblaze_0/lib/microblaze_interrupt_handler.o microblaze_0/lib/microblaze_disable_icache
+TRACE::2026-11-30.12:31:05::SCWMssOS::.o microblaze_0/lib/xgpio_g.o microblaze_0/lib/xil_mem.o microblaze_0/lib/microblaze_flush_cache_ext_range.o microblaze_0/lib/x
+TRACE::2026-11-30.12:31:05::SCWMssOS::bram_intr.o microblaze_0/lib/xil_sleepcommon.o microblaze_0/lib/xil_printf.o microblaze_0/lib/xio.o microblaze_0/lib/outbyte.o 
+TRACE::2026-11-30.12:31:05::SCWMssOS::microblaze_0/lib/microblaze_enable_exceptions.o microblaze_0/lib/xgpio_intr.o microblaze_0/lib/microblaze_invalidate_dcache_ran
+TRACE::2026-11-30.12:31:05::SCWMssOS::ge.o microblaze_0/lib/xuartlite_g.o microblaze_0/lib/microblaze_invalidate_cache_ext.o microblaze_0/lib/microblaze_sleep.o micr
+TRACE::2026-11-30.12:31:05::SCWMssOS::oblaze_0/lib/hw_exception_handler.o microblaze_0/lib/xuartlite_selftest.o microblaze_0/lib/xgpio_sinit.o microblaze_0/lib/micro
+TRACE::2026-11-30.12:31:05::SCWMssOS::blaze_update_dcache.o microblaze_0/lib/xil_testcache.o microblaze_0/lib/microblaze_selftest.o microblaze_0/lib/microblaze_inter
+TRACE::2026-11-30.12:31:05::SCWMssOS::rupts_g.o microblaze_0/lib/microblaze_enable_dcache.o microblaze_0/lib/xbram.o microblaze_0/lib/microblaze_invalidate_icache_ra
+TRACE::2026-11-30.12:31:05::SCWMssOS::nge.o microblaze_0/lib/xuartlite_sinit.o microblaze_0/lib/microblaze_init_dcache_range.o microblaze_0/lib/microblaze_invalidate
+TRACE::2026-11-30.12:31:05::SCWMssOS::_icache.o microblaze_0/lib/errno.o microblaze_0/lib/xuartlite_l.o microblaze_0/lib/microblaze_invalidate_cache_ext_range.o micr
+TRACE::2026-11-30.12:31:05::SCWMssOS::oblaze_0/lib/xil_exception.o microblaze_0/lib/pvr.o microblaze_0/lib/xgpio.o microblaze_0/lib/xil_testmem.o microblaze_0/lib/mi
+TRACE::2026-11-30.12:31:05::SCWMssOS::croblaze_update_icache.o microblaze_0/lib/xuartlite_intr.o microblaze_0/lib/microblaze_flush_dcache.o microblaze_0/lib/xil_cloc
+TRACE::2026-11-30.12:31:05::SCWMssOS::king.o microblaze_0/lib/xil_assert.o microblaze_0/lib/microblaze_enable_interrupts.o microblaze_0/lib/xgpio_extra.o microblaze_
+TRACE::2026-11-30.12:31:05::SCWMssOS::0/lib/microblaze_enable_icache.o microblaze_0/lib/microblaze_init_icache_range.o microblaze_0/lib/fcntl.o microblaze_0/lib/xgpi
+TRACE::2026-11-30.12:31:05::SCWMssOS::o_selftest.o
+
+TRACE::2026-11-30.12:31:05::SCWMssOS::'Finished building libraries'
+
+TRACE::2026-11-30.12:31:05::SCWMssOS::Copying to export directory.
+TRACE::2026-11-30.12:31:05::SCWMssOS:: Checking if to create the Supporting Applications
+TRACE::2026-11-30.12:31:05::SCWMssOS:: No Linux domain exists, trying to generate FSBL 
+LOG::2026-11-30.12:31:05::SCWSystem::Completed Processing the domain standalone_domain
+LOG::2026-11-30.12:31:05::SCWSystem::Completed Processing the sysconfig design_1_wrapper
+LOG::2026-11-30.12:31:05::SCWPlatform::Completed generating the artifacts for system configuration design_1_wrapper
+TRACE::2026-11-30.12:31:05::SCWPlatform::Started preparing the platform 
+TRACE::2026-11-30.12:31:05::SCWSystem::Writing the bif file for system config design_1_wrapper
+TRACE::2026-11-30.12:31:05::SCWSystem::dir created 
+TRACE::2026-11-30.12:31:05::SCWSystem::Writing the bif 
+TRACE::2026-11-30.12:31:05::SCWPlatform::Started writing the spfm file 
+TRACE::2026-11-30.12:31:05::SCWPlatform::Started writing the xpfm file 
+TRACE::2026-11-30.12:31:05::SCWPlatform::Completed generating the platform
+TRACE::2026-11-30.12:31:05::SCWMssOS::Saving the mss changes D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:05::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2026-11-30.12:31:05::SCWMssOS::Completed writemss as part of save.
+TRACE::2026-11-30.12:31:05::SCWMssOS::Commit changes completed.
+TRACE::2026-11-30.12:31:05::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:05::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:05::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:05::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:31:05::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:05::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:31:05::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:31:05::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:31:05::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:31:05::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:05::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:31:05::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:05::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:05::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:05::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:05::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:31:05::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:05::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:31:05::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:31:05::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:31:05::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:31:05::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:05::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:31:05::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:05::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:05::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:05::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:05::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:31:05::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:05::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:31:05::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:31:05::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:31:05::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:31:05::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:05::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:31:05::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:05::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"cmd",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/output/spi_master_mb.xsa",
+	"platIntHandOff":	"<platformDir>/hw/spi_master_mb.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"design_1_wrapper",
+	"systems":	[{
+			"systemName":	"design_1_wrapper",
+			"systemDesc":	"design_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"design_1_wrapper",
+			"sysActiveDom":	"standalone_domain",
+			"sysDefaultDom":	"standalone_domain",
+			"domains":	[{
+					"domainName":	"standalone_domain",
+					"domainDispName":	"standalone on microblaze_0",
+					"domainDesc":	"standalone_domain",
+					"processors":	"microblaze_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.3",
+					"mssFile":	"",
+					"md5Digest":	"23a495ee641f628ff7acfab9af58e994",
+					"compatibleApp":	"",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+KEYINFO::2026-11-30.12:31:05::SCWPlatform::updated the xpfm file.
+TRACE::2026-11-30.12:31:05::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:05::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:05::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:05::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:31:05::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:05::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:31:05::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:31:05::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:31:05::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:31:05::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:05::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:31:05::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:08::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:08::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:08::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:08::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:31:08::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:08::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:31:08::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:31:08::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:31:08::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:31:08::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:08::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:31:08::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:08::SCWMssOS::Saving the mss changes D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:08::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2026-11-30.12:31:08::SCWMssOS::Completed writemss as part of save.
+TRACE::2026-11-30.12:31:08::SCWMssOS::Commit changes completed.
+TRACE::2026-11-30.12:31:08::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:08::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:08::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:08::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:31:08::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:08::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:31:08::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:31:08::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:31:08::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:31:08::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:08::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:31:08::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:08::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:08::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:08::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:08::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:31:08::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:08::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:31:08::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:31:08::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:31:08::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:31:08::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:08::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:31:08::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:08::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:08::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:08::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:08::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:31:08::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:08::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:31:08::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:31:08::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:31:08::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:31:08::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:08::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:31:08::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:08::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"cmd",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/output/spi_master_mb.xsa",
+	"platIntHandOff":	"<platformDir>/hw/spi_master_mb.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"design_1_wrapper",
+	"systems":	[{
+			"systemName":	"design_1_wrapper",
+			"systemDesc":	"design_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"design_1_wrapper",
+			"sysActiveDom":	"standalone_domain",
+			"sysDefaultDom":	"standalone_domain",
+			"domains":	[{
+					"domainName":	"standalone_domain",
+					"domainDispName":	"standalone on microblaze_0",
+					"domainDesc":	"standalone_domain",
+					"processors":	"microblaze_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.3",
+					"mssFile":	"",
+					"md5Digest":	"23a495ee641f628ff7acfab9af58e994",
+					"compatibleApp":	"",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+TRACE::2026-11-30.12:31:08::SCWMssOS::Saving the mss changes D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:08::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2026-11-30.12:31:08::SCWMssOS::Completed writemss as part of save.
+TRACE::2026-11-30.12:31:08::SCWMssOS::Commit changes completed.
+TRACE::2026-11-30.12:31:08::SCWPlatform::Trying to open the hw design at D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:08::SCWPlatform::DSA given D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:08::SCWPlatform::DSA absoulate path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:08::SCWPlatform::DSA directory D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw
+TRACE::2026-11-30.12:31:08::SCWPlatform:: Platform Path D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/hw/spi_master_mb.xsa
+TRACE::2026-11-30.12:31:08::SCWPlatform:: Unique name xilinx:basys3::0.0
+TRACE::2026-11-30.12:31:08::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2026-11-30.12:31:08::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2026-11-30.12:31:08::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-11-30.12:31:08::SCWMssOS::Checking the sw design at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:08::SCWMssOS::DEBUG:  swdes dump  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-11-30.12:31:08::SCWMssOS::Sw design exists and opened at  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-11-30.12:31:08::SCWMssOS::Removing the swdes entry for  D:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss

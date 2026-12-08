@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/LeeSH/RTL/20261130_OOP_SV_Test/20261130_OOP_SV_Test.srcs/sim_1/new/tb_ram.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_ram_uvm
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/LeeSH/RTL/20261130_OOP_SV_Test/20261130_OOP_SV_Test.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

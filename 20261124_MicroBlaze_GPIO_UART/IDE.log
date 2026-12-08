@@ -1,0 +1,18 @@
+15:19:12 INFO  : Launching XSCT server: xsct.bat -n  -interactive D:\LeeSH\RTL\20261124_MicroBlaze_GPIO_UART\temp_xsdb_launch_script.tcl
+15:19:12 INFO  : Registering command handlers for Vitis TCF services
+15:19:16 INFO  : XSCT server has started successfully.
+15:19:16 INFO  : plnx-install-location is set to ''
+15:19:16 INFO  : Successfully done setting XSCT server connection channel  
+15:19:17 INFO  : Platform repository initialization has completed.
+15:19:20 INFO  : Successfully done setting workspace for the tool. 
+15:19:20 INFO  : Successfully done query RDI_DATADIR 
+15:21:09 INFO  : Result from executing command 'getProjects': design_1_wrapper
+15:21:09 INFO  : Result from executing command 'getPlatforms': 
+15:21:09 WARN  : An unexpected exception occurred in the module 'platform project logging'
+15:21:09 INFO  : Platform 'design_1_wrapper' is added to custom repositories.
+15:21:11 INFO  : Platform 'design_1_wrapper' is added to custom repositories.
+15:35:39 INFO  : Result from executing command 'getProjects': design_1_wrapper
+15:35:39 INFO  : Result from executing command 'getPlatforms': design_1_wrapper|D:/LeeSH/RTL/20261124_MicroBlaze_GPIO_UART/design_1_wrapper/export/design_1_wrapper/design_1_wrapper.xpfm
+15:35:39 INFO  : Checking for BSP changes to sync application flags for project 'hello_uart'...
+15:39:31 INFO  : Checking for BSP changes to sync application flags for project 'hello_uart'...
+15:39:48 INFO  : Checking for BSP changes to sync application flags for project 'hello_uart'...

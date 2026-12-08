@@ -1,0 +1,6 @@
+16:57:36 **** Incremental Build of configuration Debug for project led_button_system ****
+make all 
+Skipping SD card image generation. Reason: "The system project only has applications for microblaze processors."
+
+16:57:36 Build Finished (took 130ms)
+

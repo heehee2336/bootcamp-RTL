@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Nov 30 12:16:18 2026
+# Process ID: 75716
+# Current directory: D:/LeeSH/RTL/20261129_20261130_SPI_Master_Slave_miniproject_build/vivado/spi_slave_fnd/spi_slave_fnd.runs/synth_1
+# Command line: vivado.exe -log spi_fnd_slave_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source spi_fnd_slave_top.tcl
+# Log file: D:/LeeSH/RTL/20261129_20261130_SPI_Master_Slave_miniproject_build/vivado/spi_slave_fnd/spi_slave_fnd.runs/synth_1/spi_fnd_slave_top.vds
+# Journal file: D:/LeeSH/RTL/20261129_20261130_SPI_Master_Slave_miniproject_build/vivado/spi_slave_fnd/spi_slave_fnd.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source spi_fnd_slave_top.tcl -notrace

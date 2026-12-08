@@ -1,0 +1,21 @@
+15:39:48 **** Incremental Build of configuration Debug for project hello_uart ****
+make all 
+'Building file: ../src/main.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -ID:/LeeSH/RTL/20261124_MicroBlaze_GPIO_UART/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/standalone_microblaze_0/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+'Finished building: ../src/main.c'
+' '
+'Building target: hello_uart.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -LD:/LeeSH/RTL/20261124_MicroBlaze_GPIO_UART/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/standalone_microblaze_0/bsplib/lib -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "hello_uart.elf"  ./src/main.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: hello_uart.elf'
+' '
+'Invoking: MicroBlaze Print Size'
+mb-size hello_uart.elf  |tee "hello_uart.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   3228	    400	   3148	   6776	   1a78	hello_uart.elf
+'Finished building: hello_uart.elf.size'
+' '
+
+15:39:48 Build Finished (took 672ms)
+

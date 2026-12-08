@@ -1,0 +1,17 @@
+timestamp=[2026-11-20 15:50:26], mode=WORKBENCH_START, duration=0:00:04.232, duration_ms=4232, data={}
+timestamp=[2026-11-20 15:50:26], mode=WORKBENCH_UI_INIT, duration=0:00:00.560, duration_ms=560, data={editors_count=0, platform_editors_count=0, projects_count=0, platform_projects_count=0, active_platform_editor=false, projects=}
+timestamp=[2026-11-20 15:50:27], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.051, duration_ms=51, data={}
+timestamp=[2026-11-20 16:02:26], mode=APP_CREATION, duration=0:00:03.055, duration_ms=3055, data={name=led_button, project_type=sdk, os=standalone, processor=microblaze, runtime=cpp, platform=gpio_design_1_wrapper_16led_4button, application_type=application}
+timestamp=[2026-11-20 16:04:21], mode=PLATFORM_GENERATION, duration=0:00:02.732, duration_ms=2732, data={name=gpio_design_1_wrapper_16led_4button}
+timestamp=[2026-11-20 16:04:22], mode=BUILD, duration=0:00:00.353, duration_ms=353, data={name=led_button, configuration=Debug, clean_build=false}
+timestamp=[2026-11-20 16:06:28], mode=PLATFORM_GENERATION, duration=0:00:02.272, duration_ms=2272, data={name=gpio_design_1_wrapper_16led_4button}
+timestamp=[2026-11-20 16:06:29], mode=BUILD, duration=0:00:00.725, duration_ms=725, data={name=led_button, configuration=Debug, clean_build=false}
+timestamp=[2026-11-20 16:07:14], mode=PLATFORM_GENERATION, duration=0:00:02.161, duration_ms=2161, data={name=gpio_design_1_wrapper_16led_4button}
+timestamp=[2026-11-20 16:07:20], mode=PLATFORM_GENERATION, duration=0:00:02.025, duration_ms=2025, data={name=gpio_design_1_wrapper_16led_4button}
+timestamp=[2026-11-20 16:07:20], mode=BUILD, duration=0:00:00.185, duration_ms=185, data={name=led_button, configuration=Debug, clean_build=true}
+timestamp=[2026-11-20 16:07:30], mode=PLATFORM_GENERATION, duration=0:00:02.271, duration_ms=2271, data={name=gpio_design_1_wrapper_16led_4button}
+timestamp=[2026-11-20 16:07:37], mode=PLATFORM_GENERATION, duration=0:00:02.278, duration_ms=2278, data={name=gpio_design_1_wrapper_16led_4button}
+timestamp=[2026-11-20 16:24:27], mode=APP_CREATION, duration=0:00:03.264, duration_ms=3264, data={name=test, project_type=sdk, os=standalone, processor=microblaze, runtime=cpp, platform=gpio_design_1_wrapper3, application_type=application}
+timestamp=[2026-11-20 16:24:46], mode=PLATFORM_GENERATION, duration=0:00:05.733, duration_ms=5733, data={name=gpio_design_1_wrapper3}
+timestamp=[2026-11-20 16:24:47], mode=BUILD, duration=0:00:01.423, duration_ms=1423, data={name=test, configuration=Debug, clean_build=false}
+timestamp=[2026-11-20 16:25:27], mode=BUILD, duration=0:00:00.911, duration_ms=911, data={name=test, configuration=Debug, clean_build=false}

@@ -1,0 +1,21 @@
+16:25:26 **** Incremental Build of configuration Debug for project test ****
+make all 
+'Building file: ../src/helloworld.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -ID:/dev/26_FPGA_Group/4.AI_Semi_1/RTL/20261120_MicroBlaze_AXI_GPIO/vitis_workspace2/gpio_design_1_wrapper3/export/gpio_design_1_wrapper3/sw/gpio_design_1_wrapper3/standalone_microblaze_0/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: test.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -LD:/dev/26_FPGA_Group/4.AI_Semi_1/RTL/20261120_MicroBlaze_AXI_GPIO/vitis_workspace2/gpio_design_1_wrapper3/export/gpio_design_1_wrapper3/sw/gpio_design_1_wrapper3/standalone_microblaze_0/bsplib/lib -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "test.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: test.elf'
+' '
+'Invoking: MicroBlaze Print Size'
+mb-size test.elf  |tee "test.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+   2452	    272	   3108	   5832	   16c8	test.elf
+'Finished building: test.elf.size'
+' '
+
+16:25:27 Build Finished (took 904ms)
+

@@ -1,0 +1,135 @@
+15:50:35 INFO  : Launching XSCT server: xsct.bat -n  -interactive D:\verilog_workspace\20261120_MicroBlaze_AXI_GPIO\vitis_workspace_2\temp_xsdb_launch_script.tcl
+15:50:35 INFO  : Registering command handlers for Vitis TCF services
+15:50:38 INFO  : XSCT server has started successfully.
+15:50:38 INFO  : Platform repository initialization has completed.
+15:50:42 INFO  : plnx-install-location is set to ''
+15:50:42 INFO  : Successfully done setting XSCT server connection channel  
+15:50:42 INFO  : Successfully done query RDI_DATADIR 
+15:50:42 INFO  : Successfully done setting workspace for the tool. 
+16:02:27 INFO  : Result from executing command 'getProjects': gpio_design_1_wrapper_16led_4button
+16:02:27 INFO  : Result from executing command 'getPlatforms': 
+16:02:27 WARN  : An unexpected exception occurred in the module 'platform project logging'
+16:02:27 INFO  : Platform 'gpio_design_1_wrapper_16led_4button' is added to custom repositories.
+16:02:30 INFO  : Platform 'gpio_design_1_wrapper_16led_4button' is added to custom repositories.
+16:04:34 INFO  : Result from executing command 'getProjects': gpio_design_1_wrapper_16led_4button
+16:04:34 INFO  : Result from executing command 'getPlatforms': gpio_design_1_wrapper_16led_4button|D:/verilog_workspace/20261120_MicroBlaze_AXI_GPIO/vitis_workspace_2/gpio_design_1_wrapper_16led_4button/export/gpio_design_1_wrapper_16led_4button/gpio_design_1_wrapper_16led_4button.xpfm
+16:04:34 INFO  : Checking for BSP changes to sync application flags for project 'led_button'...
+16:04:57 INFO  : Checking for BSP changes to sync application flags for project 'led_button'...
+16:05:23 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+16:05:23 INFO  : Jtag cable 'Digilent Basys3 210183B81AF7A' is selected.
+16:05:23 INFO  : 'jtag frequency' command is executed.
+16:05:24 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B81AF7A" && level==0 && jtag_device_ctx=="jsn-Basys3-210183B81AF7A-0362d093-0"}' command is executed.
+16:05:26 ERROR : fpga initialization failed
+16:05:26 ERROR : Exception occured while running Program Device.
+java.lang.RuntimeException: fpga initialization failed
+16:05:26 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+----------------End of Script----------------
+
+16:05:26 ERROR : fpga initialization failed
+16:05:53 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+16:05:53 INFO  : Jtag cable 'Digilent Basys3 210183B81AF7A' is selected.
+16:05:53 INFO  : 'jtag frequency' command is executed.
+16:05:53 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B81AF7A" && level==0 && jtag_device_ctx=="jsn-Basys3-210183B81AF7A-0362d093-0"}' command is executed.
+16:05:55 ERROR : fpga initialization failed
+16:05:55 ERROR : Exception occured while running Program Device.
+java.lang.RuntimeException: fpga initialization failed
+16:05:55 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+----------------End of Script----------------
+
+16:05:55 ERROR : fpga initialization failed
+16:07:04 INFO  : Checking for BSP changes to sync application flags for project 'led_button'...
+16:08:10 INFO  : Checking for BSP changes to sync application flags for project 'led_button'...
+16:11:16 INFO  : Checking for BSP changes to sync application flags for project 'led_button'...
+16:13:43 INFO  : Checking for BSP changes to sync application flags for project 'led_button'...
+16:13:52 INFO  : Checking for BSP changes to sync application flags for project 'led_button'...
+16:14:01 INFO  : Checking for BSP changes to sync application flags for project 'led_button'...
+16:14:08 INFO  : Checking for BSP changes to sync application flags for project 'led_button'...
+16:30:39 INFO  : Checking for BSP changes to sync application flags for project 'led_button'...
+16:31:04 INFO  : Checking for BSP changes to sync application flags for project 'led_button'...
+16:44:36 INFO  : Hardware specification for platform project 'gpio_design_1_wrapper_16led_4button' is updated.
+16:44:52 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+16:44:53 INFO  : Jtag cable 'Digilent Basys3 210183B81AF7A' is selected.
+16:44:53 INFO  : 'jtag frequency' command is executed.
+16:44:53 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B81AF7A" && level==0 && jtag_device_ctx=="jsn-Basys3-210183B81AF7A-0362d093-0"}' command is executed.
+16:44:55 ERROR : fpga initialization failed
+16:44:55 ERROR : Exception occured while running Program Device.
+java.lang.RuntimeException: fpga initialization failed
+16:44:55 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+----------------End of Script----------------
+
+16:44:55 ERROR : fpga initialization failed
+16:45:37 INFO  : Result from executing command 'getProjects': gpio_design_1_wrapper_16led_4button
+16:45:37 INFO  : Result from executing command 'getPlatforms': gpio_design_1_wrapper_16led_4button|D:/verilog_workspace/20261120_MicroBlaze_AXI_GPIO/vitis_workspace_2/gpio_design_1_wrapper_16led_4button/export/gpio_design_1_wrapper_16led_4button/gpio_design_1_wrapper_16led_4button.xpfm
+16:45:37 INFO  : Checking for BSP changes to sync application flags for project 'led_button'...
+16:46:04 INFO  : Checking for BSP changes to sync application flags for project 'led_button'...
+16:46:05 INFO  : The hardware specfication used by project 'led_button' is out of sync with the platform. Resource files extracted from the hardware specfiication will be updated.
+16:46:05 INFO  : The file 'D:\verilog_workspace\20261120_MicroBlaze_AXI_GPIO\vitis_workspace_2\led_button\_ide\bitstream\gpio_design_1_wrapper_16led_4button.bit' stored in project is removed.
+16:46:05 INFO  : The file 'D:\verilog_workspace\20261120_MicroBlaze_AXI_GPIO\vitis_workspace_2\led_button\_ide\bitstream\gpio_design_1_wrapper_16led_4button.mmi' stored in project is removed.
+16:46:05 INFO  : The updated bitstream files are copied from platform to folder 'D:\verilog_workspace\20261120_MicroBlaze_AXI_GPIO\vitis_workspace_2\led_button\_ide\bitstream' in project 'led_button'.
+16:54:08 INFO  : Result from executing command 'getProjects': gpio_design_1_wrapper_16led_4button
+16:54:08 INFO  : Result from executing command 'getPlatforms': gpio_design_1_wrapper_16led_4button|D:/verilog_workspace/20261120_MicroBlaze_AXI_GPIO/vitis_workspace_2/gpio_design_1_wrapper_16led_4button/export/gpio_design_1_wrapper_16led_4button/gpio_design_1_wrapper_16led_4button.xpfm
+16:54:09 INFO  : Checking for BSP changes to sync application flags for project 'led_button'...
+16:54:11 INFO  : Checking for BSP changes to sync application flags for project 'led_button'...
+16:54:28 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+16:54:28 INFO  : Jtag cable 'Digilent Basys3 210183B81AF7A' is selected.
+16:54:28 INFO  : 'jtag frequency' command is executed.
+16:54:28 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B81AF7A" && level==0 && jtag_device_ctx=="jsn-Basys3-210183B81AF7A-0362d093-0"}' command is executed.
+16:54:31 ERROR : fpga initialization failed
+16:54:31 ERROR : Exception occured while running Program Device.
+java.lang.RuntimeException: fpga initialization failed
+16:54:31 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+----------------End of Script----------------
+
+16:54:31 ERROR : fpga initialization failed
+16:54:42 INFO  : Checking for BSP changes to sync application flags for project 'led_button'...
+16:55:24 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+16:55:24 INFO  : Jtag cable 'Digilent Basys3 210183B81AF7A' is selected.
+16:55:24 INFO  : 'jtag frequency' command is executed.
+16:55:24 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B81AF7A" && level==0 && jtag_device_ctx=="jsn-Basys3-210183B81AF7A-0362d093-0"}' command is executed.
+16:55:27 ERROR : fpga initialization failed
+16:55:27 ERROR : Exception occured while running Program Device.
+java.lang.RuntimeException: fpga initialization failed
+16:55:27 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+----------------End of Script----------------
+
+16:55:27 ERROR : fpga initialization failed
+16:56:47 INFO  : Hardware specification for platform project 'gpio_design_1_wrapper_16led_4button' is updated.
+16:57:05 INFO  : Result from executing command 'getProjects': gpio_design_1_wrapper_16led_4button
+16:57:05 INFO  : Result from executing command 'getPlatforms': gpio_design_1_wrapper_16led_4button|D:/verilog_workspace/20261120_MicroBlaze_AXI_GPIO/vitis_workspace_2/gpio_design_1_wrapper_16led_4button/export/gpio_design_1_wrapper_16led_4button/gpio_design_1_wrapper_16led_4button.xpfm
+16:57:05 INFO  : Checking for BSP changes to sync application flags for project 'led_button'...
+16:57:06 INFO  : Updating application flags with new BSP settings...
+16:57:06 INFO  : Successfully updated application flags for project led_button.
+16:57:08 INFO  : The hardware specfication used by project 'led_button' is out of sync with the platform. Resource files extracted from the hardware specfiication will be updated.
+16:57:08 INFO  : The file 'D:\verilog_workspace\20261120_MicroBlaze_AXI_GPIO\vitis_workspace_2\led_button\_ide\bitstream\gpio_design_1_wrapper_16led_4button.bit' stored in project is removed.
+16:57:08 INFO  : The file 'D:\verilog_workspace\20261120_MicroBlaze_AXI_GPIO\vitis_workspace_2\led_button\_ide\bitstream\gpio_design_1_wrapper_16led_4button.mmi' stored in project is removed.
+16:57:08 INFO  : The updated bitstream files are copied from platform to folder 'D:\verilog_workspace\20261120_MicroBlaze_AXI_GPIO\vitis_workspace_2\led_button\_ide\bitstream' in project 'led_button'.
+16:57:08 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+16:57:09 INFO  : Jtag cable 'Digilent Basys3 210183B81AF7A' is selected.
+16:57:09 INFO  : 'jtag frequency' command is executed.
+16:57:09 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B81AF7A" && level==0 && jtag_device_ctx=="jsn-Basys3-210183B81AF7A-0362d093-0"}' command is executed.
+16:57:11 ERROR : fpga initialization failed
+16:57:11 ERROR : Exception occured while running Program Device.
+java.lang.RuntimeException: fpga initialization failed
+16:57:11 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+----------------End of Script----------------
+
+16:57:11 ERROR : fpga initialization failed
+16:57:34 INFO  : Checking for BSP changes to sync application flags for project 'led_button'...
+16:57:42 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+16:57:42 INFO  : Jtag cable 'Digilent Basys3 210183B81AF7A' is selected.
+16:57:42 INFO  : 'jtag frequency' command is executed.
+16:57:42 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Basys3 210183B81AF7A" && level==0 && jtag_device_ctx=="jsn-Basys3-210183B81AF7A-0362d093-0"}' command is executed.
+16:57:45 ERROR : fpga initialization failed
+16:57:45 ERROR : Exception occured while running Program Device.
+java.lang.RuntimeException: fpga initialization failed
+16:57:45 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+----------------End of Script----------------
+
+16:57:45 ERROR : fpga initialization failed

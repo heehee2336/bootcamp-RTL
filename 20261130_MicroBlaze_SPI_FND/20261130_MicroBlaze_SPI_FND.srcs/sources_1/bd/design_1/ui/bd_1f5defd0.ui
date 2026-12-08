@@ -1,0 +1,53 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.69032",
+   "Default View_TopLeft":"-161,-20",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
+#  -string -flagsOSRD
+preplace port btn -pg 1 -lvl 7 -x 1990 -y 70 -defaultsOSRD
+preplace port usb_uart -pg 1 -lvl 7 -x 1990 -y 200 -defaultsOSRD
+preplace port sys_clock -pg 1 -lvl 0 -x -50 -y 900 -defaultsOSRD
+preplace port reset -pg 1 -lvl 0 -x -50 -y 820 -defaultsOSRD
+preplace portBus fnd_com -pg 1 -lvl 7 -x 1990 -y 470 -defaultsOSRD
+preplace portBus fnd_data -pg 1 -lvl 7 -x 1990 -y 490 -defaultsOSRD
+preplace inst clk_wiz_0 -pg 1 -lvl 2 -x 370 -y 890 -defaultsOSRD
+preplace inst microblaze_0 -pg 1 -lvl 4 -x 1090 -y 660 -defaultsOSRD
+preplace inst microblaze_0_local_memory -pg 1 -lvl 5 -x 1530 -y 670 -defaultsOSRD
+preplace inst mdm_1 -pg 1 -lvl 3 -x 650 -y 660 -defaultsOSRD
+preplace inst rst_clk_wiz_0_100M -pg 1 -lvl 3 -x 650 -y 840 -defaultsOSRD
+preplace inst axi_gpio_0 -pg 1 -lvl 6 -x 1840 -y 70 -defaultsOSRD
+preplace inst axi_uartlite_0 -pg 1 -lvl 6 -x 1840 -y 210 -defaultsOSRD
+preplace inst axi_spi_fnd_ip_0 -pg 1 -lvl 6 -x 1840 -y 360 -defaultsOSRD
+preplace inst microblaze_0_axi_periph -pg 1 -lvl 5 -x 1530 -y 190 -defaultsOSRD
+preplace inst spi_fnd_controller_0 -pg 1 -lvl 5 -x 1530 -y 470 -defaultsOSRD
+preplace inst util_vector_logic_0 -pg 1 -lvl 1 -x 120 -y 760 -defaultsOSRD
+preplace netloc sys_clock_1 1 0 2 NJ 900 N
+preplace netloc microblaze_0_Clk 1 2 4 460 580 850 560 1350 350 1720
+preplace netloc clk_wiz_0_locked 1 2 1 480 880n
+preplace netloc rst_clk_wiz_0_100M_mb_reset 1 3 1 850 690n
+preplace netloc rst_clk_wiz_0_100M_bus_struct_reset 1 3 2 840 570 1330J
+preplace netloc mdm_1_debug_sys_rst 1 2 2 480 590 820
+preplace netloc rst_clk_wiz_0_100M_peripheral_aresetn 1 3 3 830J 550 1330 30 1700
+preplace netloc axi_spi_fnd_ip_0_sclk 1 4 3 1370 360 1690J 460 1970
+preplace netloc axi_spi_fnd_ip_0_mosi 1 4 3 1380 370 1680J 450 1950
+preplace netloc axi_spi_fnd_ip_0_ss_n 1 4 3 1360 -10 NJ -10 1960
+preplace netloc spi_fnd_controller_0_miso 1 5 1 1730 350n
+preplace netloc spi_fnd_controller_0_fnd_com 1 5 2 NJ 470 NJ
+preplace netloc spi_fnd_controller_0_fnd_data 1 5 2 NJ 490 NJ
+preplace netloc Net 1 0 2 -30 880 N
+preplace netloc util_vector_logic_0_Res 1 1 2 NJ 760 470
+preplace netloc microblaze_0_dlmb_1 1 4 1 N 640
+preplace netloc microblaze_0_ilmb_1 1 4 1 N 660
+preplace netloc microblaze_0_axi_periph_M01_AXI 1 5 1 N 190
+preplace netloc microblaze_0_debug 1 3 1 N 650
+preplace netloc axi_uartlite_0_UART 1 6 1 NJ 200
+preplace netloc axi_gpio_0_GPIO 1 6 1 NJ 70
+preplace netloc microblaze_0_M_AXI_DP 1 4 1 1340 90n
+preplace netloc microblaze_0_axi_periph_M00_AXI 1 5 1 1680 50n
+preplace netloc microblaze_0_axi_periph_M02_AXI 1 5 1 1710 210n
+levelinfo -pg 1 -50 120 370 650 1090 1530 1840 1990
+pagesize -pg 1 -db -bbox -sgen -170 -30 2130 960
+"
+}
+0

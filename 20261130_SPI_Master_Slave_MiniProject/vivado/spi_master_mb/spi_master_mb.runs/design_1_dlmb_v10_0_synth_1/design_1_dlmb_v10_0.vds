@@ -1,0 +1,19 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Nov 30 12:20:11 2026
+# Process ID: 61424
+# Current directory: D:/LeeSH/RTL/20261129_20261130_SPI_Master_Slave_miniproject_build/vivado/spi_master_mb/spi_master_mb.runs/design_1_dlmb_v10_0_synth_1
+# Command line: vivado.exe -log design_1_dlmb_v10_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_dlmb_v10_0.tcl
+# Log file: D:/LeeSH/RTL/20261129_20261130_SPI_Master_Slave_miniproject_build/vivado/spi_master_mb/spi_master_mb.runs/design_1_dlmb_v10_0_synth_1/design_1_dlmb_v10_0.vds
+# Journal file: D:/LeeSH/RTL/20261129_20261130_SPI_Master_Slave_miniproject_build/vivado/spi_master_mb/spi_master_mb.runs/design_1_dlmb_v10_0_synth_1\vivado.jou
+#-----------------------------------------------------------
+source design_1_dlmb_v10_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/LeeSH/RTL/20261129_20261130_SPI_Master_Slave_miniproject_build/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2020.2/data/ip'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is d:/LeeSH/RTL/20261129_20261130_SPI_Master_Slave_miniproject_build/vivado/spi_master_mb/spi_master_mb.cache/ip 
+INFO: [IP_Flow 19-4838] Using cached IP synthesis design for IP design_1_dlmb_v10_0, cache-ID = 0cebd2336d8120b0.
+INFO: [Common 17-206] Exiting Vivado at Mon Nov 30 12:20:22 2026...

@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Webtalk v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Nov 30 05:32:56 2026
+# Process ID: 35524
+# Current directory: D:/LeeSH/RTL/20261126_personalproject_axi_spi_fnd/20261126_personalproject_axi_spi_fnd.sim/sim_1/behav/xsim
+# Command line: wbtcv.exe -mode batch -source D:/LeeSH/RTL/20261126_personalproject_axi_spi_fnd/20261126_personalproject_axi_spi_fnd.sim/sim_1/behav/xsim/xsim.dir/tb_spi_fnd_controller_behav/webtalk/xsim_webtalk.tcl -notrace
+# Log file: D:/LeeSH/RTL/20261126_personalproject_axi_spi_fnd/20261126_personalproject_axi_spi_fnd.sim/sim_1/behav/xsim/webtalk.log
+# Journal file: D:/LeeSH/RTL/20261126_personalproject_axi_spi_fnd/20261126_personalproject_axi_spi_fnd.sim/sim_1/behav/xsim\webtalk.jou
+#-----------------------------------------------------------
+source D:/LeeSH/RTL/20261126_personalproject_axi_spi_fnd/20261126_personalproject_axi_spi_fnd.sim/sim_1/behav/xsim/xsim.dir/tb_spi_fnd_controller_behav/webtalk/xsim_webtalk.tcl -notrace

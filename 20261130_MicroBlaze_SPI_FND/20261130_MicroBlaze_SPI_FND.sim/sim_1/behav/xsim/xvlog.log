@@ -1,0 +1,14 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/LeeSH/RTL/20261130_MicroBlaze_SPI_FND/20261130_MicroBlaze_SPI_FND.srcs/sources_1/imports/sources_1/imports/10000counter/fnd_controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fnd_controller
+INFO: [VRFC 10-311] analyzing module clk_div
+INFO: [VRFC 10-311] analyzing module counter_4
+INFO: [VRFC 10-311] analyzing module decoder_2x4
+INFO: [VRFC 10-311] analyzing module digit_splitter
+INFO: [VRFC 10-311] analyzing module mux_4x1
+INFO: [VRFC 10-311] analyzing module bcd
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/LeeSH/RTL/20261130_MicroBlaze_SPI_FND/20261130_MicroBlaze_SPI_FND.srcs/sources_1/imports/sources_1/new/spi_slave.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module spi_slave
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/LeeSH/RTL/20261130_MicroBlaze_SPI_FND/20261130_MicroBlaze_SPI_FND.srcs/sources_1/imports/sources_1/new/spi_fnd_controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module spi_fnd_controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/LeeSH/RTL/20261130_MicroBlaze_SPI_FND/20261130_MicroBlaze_SPI_FND.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

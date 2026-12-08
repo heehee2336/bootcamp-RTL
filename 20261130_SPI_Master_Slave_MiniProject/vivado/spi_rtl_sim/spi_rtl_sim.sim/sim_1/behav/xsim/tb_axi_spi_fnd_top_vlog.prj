@@ -1,0 +1,19 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../../ip_repo/axi_spi_fnd_ip_1.0/hdl/axi_spi_fnd_ip_v1_0_S00_AXI.v" \
+"../../../../../../rtl/axi_sim/axi_spi_fnd_top.v" \
+"../../../../../../rtl/axi_sim/axi_spi_peripheral.v" \
+"../../../../../../rtl/spi_slave/fnd_controller.v" \
+"../../../../../../rtl/spi_slave/spi_fnd_controller.v" \
+"../../../../../../ip_repo/axi_spi_fnd_ip_1.0/hdl/spi_master.v" \
+"../../../../../../rtl/spi_slave/spi_slave.v" \
+
+sv xil_defaultlib  \
+"../../../../../../rtl/axi_sim/axi_master.sv" \
+"../../../../../../sim/tb_axi_spi_fnd_top.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

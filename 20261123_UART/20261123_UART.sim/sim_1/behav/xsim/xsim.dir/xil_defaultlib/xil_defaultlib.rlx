@@ -1,0 +1,7 @@
+0.7
+2020.2
+Nov 18 2020
+09:47:47
+D:/LeeSH/RTL/20261123_UART/20261123_UART.sim/sim_1/behav/xsim/glbl.v,1605673889,verilog,,,,glbl,,uvm,,,,,,
+D:/LeeSH/RTL/20261123_UART/20261123_UART.srcs/sim_1/new/tb_uart.sv,1795415957,systemVerilog,,,,tb_uart,,uvm,,,,,,
+D:/LeeSH/RTL/20261123_UART/20261123_UART.srcs/sources_1/new/uart.v,1795416332,verilog,,,,uart;uart_rx;uart_tx,,uvm,,,,,,

@@ -1,0 +1,28 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Nov 30 12:24:36 2026
+# Process ID: 26184
+# Current directory: D:/LeeSH/RTL/20261130_MicroBlaze_SPI_FND
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent60848 D:\LeeSH\RTL\20261130_MicroBlaze_SPI_FND\20261130_MicroBlaze_SPI_FND.xpr
+# Log file: D:/LeeSH/RTL/20261130_MicroBlaze_SPI_FND/vivado.log
+# Journal file: D:/LeeSH/RTL/20261130_MicroBlaze_SPI_FND\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/LeeSH/RTL/20261130_MicroBlaze_SPI_FND/20261130_MicroBlaze_SPI_FND.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/LeeSH/RTL/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2020.2/data/ip'.
+open_project: Time (s): cpu = 00:00:17 ; elapsed = 00:00:07 . Memory (MB): peak = 1102.863 ; gain = 0.000
+update_compile_order -fileset sources_1
+INFO: [Vivado 12-8231] Launching Vitis
+INFO: [Vivado 12-417] Running vitis
+INFO: [Vivado 12-8232] Vitis launch initiated. Please check console for any further messages.
+INFO: [Vivado 12-8231] Launching Vitis
+INFO: [Vivado 12-417] Running vitis
+INFO: [Vivado 12-8232] Vitis launch initiated. Please check console for any further messages.
+exit
+INFO: [Common 17-206] Exiting Vivado at Mon Nov 30 13:13:08 2026...

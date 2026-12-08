@@ -1,0 +1,32 @@
+
+#include "xil_printf.h"
+#include "xparameters.h"
+#include "sleep.h"
+#include "xgpio.h"
+
+#define GPIO_FND_DEV_ID XPAR_AXI_GPIO_0_DEVICE_ID
+#define GPIO_LED_DEV_ID XPAR_AXI_GPIO_1_DEVICE_ID
+#define GPIO_BTN_DEV_ID XPAR_AXI_GPIO_2_DEVICE_ID
+#define GPIO_SW_DEV_ID XPAR_AXI_GPIO_3_DEVICE_ID
+
+XGpio GPIO_LED;
+
+int main()
+{
+	// 1. AXI GPIO CHOGIHWA
+	XGpio_Initialize(&GPIO_LED, GPIO_LED_DEV_ID);
+	// 2. INOUTPUT DIRECTION SETTING
+	XGpio_SetDataDirection(&GPIO_LED,1,0x0000); // 0 : OUTPUT mode , 1 : INPUT mode
+
+	while (1)
+   {
+		XGpio_DiscreteWrite(&GPIO_LED, 1, 0xffff);
+		//sleep(1); // sec
+		usleep(200000); // micro sec
+		XGpio_DiscreteWrite(&GPIO_LED, 1, 0x0000);
+		//sleep(1);
+		usleep(200000);
+   }
+
+   return 0;
+}

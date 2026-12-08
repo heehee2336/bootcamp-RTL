@@ -1,0 +1,14 @@
+verilog xil_defaultlib --include "../../../../20261124_MicroBlaze_GPIO_UART.gen/sources_1/bd/design_1/ipshared/ec67/hdl" --include "../../../../20261124_MicroBlaze_GPIO_UART.gen/sources_1/bd/design_1/ipshared/d0f7" \
+"../../../bd/design_1/ip/design_1_lmb_bram_0/sim/design_1_lmb_bram_0.v" \
+"../../../bd/design_1/ip/design_1_xbar_0/sim/design_1_xbar_0.v" \
+"../../../bd/design_1/ip/design_1_microblaze_0_xlconcat_0/sim/design_1_microblaze_0_xlconcat_0.v" \
+"../../../bd/design_1/ip/design_1_clk_wiz_1_0/design_1_clk_wiz_1_0_clk_wiz.v" \
+"../../../bd/design_1/ip/design_1_clk_wiz_1_0/design_1_clk_wiz_1_0.v" \
+"../../../bd/design_1/ipshared/d5c9/hdl/uart_v1_0_S00_AXI.v" \
+"../../../bd/design_1/ipshared/d5c9/hdl/uart_v1_0.v" \
+"../../../bd/design_1/ip/design_1_uart_1_0/sim/design_1_uart_1_0.v" \
+"../../../bd/design_1/sim/design_1.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+nosort

@@ -1,0 +1,16 @@
+verilog xil_defaultlib --include "../../../../20261130_MicroBlaze_SPI_FND.gen/sources_1/bd/design_1/ipshared/d0f7" --include "../../../../20261130_MicroBlaze_SPI_FND.gen/sources_1/bd/design_1/ipshared/ec67/hdl" \
+"../../../bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0_clk_wiz.v" \
+"../../../bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0.v" \
+"../../../bd/design_1/ip/design_1_lmb_bram_0/sim/design_1_lmb_bram_0.v" \
+"../../../bd/design_1/ipshared/bb46/hdl/axi_spi_fnd_ip_v1_0_S00_AXI.v" \
+"../../../bd/design_1/ipshared/bb46/hdl/axi_spi_fnd_ip_v1_0.v" \
+"../../../../20261130_MicroBlaze_SPI_FND.gen/sources_1/bd/design_1/ipshared/bb46/hdl/spi_master.v" \
+"../../../bd/design_1/ip/design_1_axi_spi_fnd_ip_0_0/sim/design_1_axi_spi_fnd_ip_0_0.v" \
+"../../../bd/design_1/ip/design_1_xbar_0/sim/design_1_xbar_0.v" \
+"../../../bd/design_1/ip/design_1_spi_fnd_controller_0_0/sim/design_1_spi_fnd_controller_0_0.v" \
+"../../../bd/design_1/sim/design_1.v" \
+"../../../bd/design_1/ip/design_1_util_vector_logic_0_0/sim/design_1_util_vector_logic_0_0.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+nosort

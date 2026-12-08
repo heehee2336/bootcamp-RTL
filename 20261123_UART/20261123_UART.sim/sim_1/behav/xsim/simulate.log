@@ -1,0 +1,7 @@
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+[            86925000] : TX Done! Data = aa
+[           173755000] : TX Done! Data = 55
+[           260585000] : TX Done! Data = cc
+[           347415000] : TX Done! Data = 33
+$finish called at time : 347435 ns : File "D:/LeeSH/RTL/20261123_UART/20261123_UART.srcs/sim_1/new/tb_uart.sv" Line 68

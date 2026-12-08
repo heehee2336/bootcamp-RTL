@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="helloWorld" location="D:/dev/26_FPGA_Group/4.AI_Semi_1/RTL/20261120_MicroBlaze_AXI_GPIO/vitis_workspace/helloWorld" platform="D:/dev/26_FPGA_Group/4.AI_Semi_1/RTL/20261120_MicroBlaze_AXI_GPIO/vitis_workspace/gpio_design_1_wrapper/export/gpio_design_1_wrapper/gpio_design_1_wrapper.xpfm" platformUID="xilinx:basys3::0.0(custom)" systemProject="helloWorld_system" sysConfig="gpio_design_1_wrapper" runtime="cpp" cpu="standalone_microblaze_0" cpuInstance="microblaze_0" os="standalone" mssSignature="72fd59c5b15c1bd7d97d44f581a9d8c4">
+  <configuration name="Debug" id="xilinx.gnu.mb.exe.debug.1138013001">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.mb.exe.release.146722354" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="hello_world"/>
+</sdkproject:SdkProject>

@@ -1,0 +1,21 @@
+2026-11-30T16:09:03.179586400255-16:09:03 **** Incremental Build of configuration Debug for project spi_fnd_app ****
+000-make all 
+000-'Building file: ../src/main.c'
+000-'Invoking: MicroBlaze gcc compiler'
+000-mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -ID:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/standalone_domain/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+000-'Finished building: ../src/main.c'
+000-' '
+000-'Building target: spi_fnd_app.elf'
+000-'Invoking: MicroBlaze gcc linker'
+000-mb-gcc -Wl,-T -Wl,../src/lscript.ld -LD:/LeeSH/RTL/20261130_SPI_Master_Slave_MiniProject/vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/standalone_domain/bsplib/lib -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "spi_fnd_app.elf"  ./src/driver/spi_fnd/spi_fnd.o  ./src/driver/button/button.o  ./src/main.o  ./.metadata/.plugins/org.eclipse.cdt.make.core/specs.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+000-'Finished building target: spi_fnd_app.elf'
+000-' '
+000-'Invoking: MicroBlaze Print Size'
+000-mb-size spi_fnd_app.elf  |tee "spi_fnd_app.elf.size"
+000-   text	   data	    bss	    dec	    hex	filename
+000-   7556	    288	   3172	  11016	   2b08	spi_fnd_app.elf
+000-'Finished building: spi_fnd_app.elf.size'
+000-' '
+00255-
+16:09:07 Build Finished (took 4s.489ms)
+

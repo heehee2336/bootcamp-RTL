@@ -1,0 +1,20 @@
+timestamp=[2026-11-20 13:45:57], mode=WORKBENCH_START, duration=0:00:05.103, duration_ms=5103, data={}
+timestamp=[2026-11-20 13:45:58], mode=WORKBENCH_UI_INIT, duration=0:00:00.606, duration_ms=606, data={editors_count=0, platform_editors_count=0, projects_count=0, platform_projects_count=0, active_platform_editor=false, projects=}
+timestamp=[2026-11-20 13:46:02], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:04.138, duration_ms=4138, data={}
+timestamp=[2026-11-20 13:52:04], mode=APP_CREATION, duration=0:00:07.418, duration_ms=7418, data={name=helloworld, project_type=sdk, os=standalone, processor=microblaze, runtime=cpp, platform=gpio_design_1_wrapper, application_type=application}
+timestamp=[2026-11-20 14:03:26], mode=PLATFORM_GENERATION, duration=0:00:10.166, duration_ms=10166, data={name=gpio_design_1_wrapper}
+timestamp=[2026-11-20 14:03:28], mode=BUILD, duration=0:00:02.715, duration_ms=2715, data={name=helloworld, configuration=Debug, clean_build=false}
+timestamp=[2026-11-20 14:04:40], mode=BUILD, duration=0:00:01.135, duration_ms=1135, data={name=helloworld, configuration=Debug, clean_build=false}
+timestamp=[2026-11-20 14:21:18], mode=WORKBENCH_START, duration=0:00:08.535, duration_ms=8535, data={}
+timestamp=[2026-11-20 14:21:18], mode=WORKBENCH_UI_INIT, duration=0:00:00.626, duration_ms=626, data={editors_count=4, platform_editors_count=1, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=RemoteSystemsTempFiles,gpio_design_1_wrapper,helloworld,helloworld_system}
+timestamp=[2026-11-20 14:21:18], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.047, duration_ms=47, data={}
+timestamp=[2026-11-20 14:34:47], mode=PLATFORM_GENERATION, duration=0:00:01.338, duration_ms=1338, data={name=gpio_design_1_wrapper}
+timestamp=[2026-11-20 14:35:47], mode=BUILD, duration=0:00:00.473, duration_ms=473, data={name=helloworld, configuration=Debug, clean_build=false}
+timestamp=[2026-11-20 15:06:28], mode=PLATFORM_GENERATION, duration=0:00:01.301, duration_ms=1301, data={name=gpio_design_1_wrapper}
+timestamp=[2026-11-20 15:06:30], mode=BUILD, duration=0:00:01.490, duration_ms=1490, data={name=helloworld, configuration=Debug, clean_build=false}
+timestamp=[2026-11-20 15:10:59], mode=BUILD, duration=0:00:01.056, duration_ms=1056, data={name=helloworld, configuration=Debug, clean_build=false}
+timestamp=[2026-11-20 15:15:06], mode=BUILD, duration=0:00:01.055, duration_ms=1055, data={name=helloworld, configuration=Debug, clean_build=false}
+timestamp=[2026-11-20 15:24:11], mode=WORKBENCH_START, duration=0:00:24.464, duration_ms=24464, data={}
+timestamp=[2026-11-20 15:24:13], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.122, duration_ms=122, data={}
+timestamp=[2026-11-20 15:24:13], mode=WORKBENCH_UI_INIT, duration=0:00:01.825, duration_ms=1825, data={editors_count=4, platform_editors_count=1, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=RemoteSystemsTempFiles,gpio_design_1_wrapper,helloworld,helloworld_system}
+timestamp=[2026-11-20 15:25:38], mode=BUILD, duration=0:00:00.590, duration_ms=590, data={name=helloworld, configuration=Debug, clean_build=false}

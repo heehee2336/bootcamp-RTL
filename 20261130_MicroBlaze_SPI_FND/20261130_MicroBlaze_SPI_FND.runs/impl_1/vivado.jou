@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Nov 30 16:34:46 2026
+# Process ID: 27472
+# Current directory: D:/LeeSH/RTL/20261130_MicroBlaze_SPI_FND/20261130_MicroBlaze_SPI_FND.runs/impl_1
+# Command line: vivado.exe -log spi_fnd_controller.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source spi_fnd_controller.tcl -notrace
+# Log file: D:/LeeSH/RTL/20261130_MicroBlaze_SPI_FND/20261130_MicroBlaze_SPI_FND.runs/impl_1/spi_fnd_controller.vdi
+# Journal file: D:/LeeSH/RTL/20261130_MicroBlaze_SPI_FND/20261130_MicroBlaze_SPI_FND.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source spi_fnd_controller.tcl -notrace
