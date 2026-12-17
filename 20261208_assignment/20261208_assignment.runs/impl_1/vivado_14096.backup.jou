@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Tue Dec  8 15:37:48 2026
+# Process ID: 14096
+# Current directory: D:/LeeSH/RTL/20261208_assignment/20261208_assignment.runs/impl_1
+# Command line: vivado.exe -log top_VGA_RGB_SW.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source top_VGA_RGB_SW.tcl -notrace
+# Log file: D:/LeeSH/RTL/20261208_assignment/20261208_assignment.runs/impl_1/top_VGA_RGB_SW.vdi
+# Journal file: D:/LeeSH/RTL/20261208_assignment/20261208_assignment.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source top_VGA_RGB_SW.tcl -notrace

@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Tue Dec  8 14:39:31 2026
+# Process ID: 7868
+# Current directory: D:/LeeSH/RTL/20261208_VGA_Switch_Color/20261208_VGA_Switch_Color.runs/synth_1
+# Command line: vivado.exe -log top_VGA_RGB_SW.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_VGA_RGB_SW.tcl
+# Log file: D:/LeeSH/RTL/20261208_VGA_Switch_Color/20261208_VGA_Switch_Color.runs/synth_1/top_VGA_RGB_SW.vds
+# Journal file: D:/LeeSH/RTL/20261208_VGA_Switch_Color/20261208_VGA_Switch_Color.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source top_VGA_RGB_SW.tcl -notrace

@@ -1,0 +1,372 @@
+
+*** Running vivado
+    with args -log top_VGA_Lenna.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_VGA_Lenna.tcl
+
+
+
+****** Vivado v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source top_VGA_Lenna.tcl -notrace
+Command: synth_design -top top_VGA_Lenna -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 16664
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1103.594 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'top_VGA_Lenna' [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/imports/new/top_VGA_Lenna.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'VGA_Decoder' [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/imports/new/VGA_Decoder.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'pclk_gen' [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/imports/new/VGA_Decoder.sv:42]
+INFO: [Synth 8-6155] done synthesizing module 'pclk_gen' (1#1) [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/imports/new/VGA_Decoder.sv:42]
+INFO: [Synth 8-6157] synthesizing module 'pixel_counter' [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/imports/new/VGA_Decoder.sv:67]
+	Parameter H_MAX bound to: 800 - type: integer 
+	Parameter V_MAX bound to: 525 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'pixel_counter' (2#1) [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/imports/new/VGA_Decoder.sv:67]
+INFO: [Synth 8-6157] synthesizing module 'sync_decoder' [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/imports/new/VGA_Decoder.sv:109]
+	Parameter H_Visible_area bound to: 640 - type: integer 
+	Parameter H_Front_porch bound to: 16 - type: integer 
+	Parameter H_sync_pulse bound to: 96 - type: integer 
+	Parameter H_Back_porch bound to: 48 - type: integer 
+	Parameter H_Whole_line bound to: 800 - type: integer 
+	Parameter V_Visible_area bound to: 480 - type: integer 
+	Parameter V_Front_porch bound to: 10 - type: integer 
+	Parameter V_sync_pulse bound to: 2 - type: integer 
+	Parameter V_Back_porch bound to: 33 - type: integer 
+	Parameter V_Whole_line bound to: 525 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'sync_decoder' (3#1) [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/imports/new/VGA_Decoder.sv:109]
+INFO: [Synth 8-6155] done synthesizing module 'VGA_Decoder' (4#1) [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/imports/new/VGA_Decoder.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'imgLenna' [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/imports/new/imgLenna.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'imgRom' [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/imports/new/imgLenna.sv:32]
+INFO: [Synth 8-3876] $readmem data file 'Lenna_320x240.mem' is read successfully [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/imports/new/imgLenna.sv:39]
+INFO: [Synth 8-6155] done synthesizing module 'imgRom' (5#1) [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/imports/new/imgLenna.sv:32]
+INFO: [Synth 8-6157] synthesizing module 'rom_reader' [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/imports/new/imgLenna.sv:49]
+INFO: [Synth 8-6155] done synthesizing module 'rom_reader' (6#1) [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/imports/new/imgLenna.sv:49]
+INFO: [Synth 8-6155] done synthesizing module 'imgLenna' (7#1) [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/imports/new/imgLenna.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'pipe' [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/imports/new/pipe.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'pipe' (8#1) [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/imports/new/pipe.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'gray_filter' [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/new/gray_filter.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'gray_filter' (9#1) [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/new/gray_filter.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'bin_filter' [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/new/bin_filter.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'bin_filter' (10#1) [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/new/bin_filter.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'sobel_filter' [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/new/sobel_filter.sv:3]
+	Parameter THRESHOLD bound to: 12 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'sobel_filter' (11#1) [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/new/sobel_filter.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'top_VGA_Lenna' (12#1) [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/sources_1/imports/new/top_VGA_Lenna.sv:2]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1117.984 ; gain = 14.391
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1117.984 ; gain = 14.391
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1117.984 ; gain = 14.391
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1117.984 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/constrs_1/imports/RTL/MY_Basys-3-Master.xdc]
+Finished Parsing XDC File [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/constrs_1/imports/RTL/MY_Basys-3-Master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.srcs/constrs_1/imports/RTL/MY_Basys-3-Master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_VGA_Lenna_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_VGA_Lenna_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1216.148 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1216.148 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1216.148 ; gain = 112.555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1216.148 ; gain = 112.555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1216.148 ; gain = 112.555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1216.148 ; gain = 112.555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   10 Bit       Adders := 2     
+	   2 Input    8 Bit       Adders := 1     
+	   2 Input    7 Bit       Adders := 2     
+	   2 Input    2 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               16 Bit    Registers := 1     
+	               12 Bit    Registers := 5     
+	               10 Bit    Registers := 2     
+	                4 Bit    Registers := 9     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 14    
++---RAMs : 
+	               2K Bit	(640 X 4 bit)          RAMs := 2     
++---ROMs : 
+	                    ROMs := 1     
++---Muxes : 
+	   2 Input   17 Bit        Muxes := 1     
+	   2 Input   12 Bit        Muxes := 4     
+	   2 Input    7 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1216.148 ; gain = 112.555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping	Report
++------------+------------+---------------+----------------+
+|Module Name | RTL Object | Depth x Width | Implemented As | 
++------------+------------+---------------+----------------+
+|imgRom      | data_reg   | 131072x16     | Block RAM      | 
++------------+------------+---------------+----------------+
+
+
+Block RAM: Preliminary Mapping	Report (see note below)
++--------------+--------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name   | RTL Object               | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++--------------+--------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|top_VGA_Lenna | u_sobel_filter/line2_reg | 0 K x 4(READ_FIRST)    | W | R |                        |   |   | Port A           | 1      | 0      | 
++--------------+--------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+Distributed RAM: Preliminary Mapping	Report (see note below)
++--------------+--------------------------+-----------+----------------------+------------------------------+
+|Module Name   | RTL Object               | Inference | Size (Depth x Width) | Primitives                   | 
++--------------+--------------------------+-----------+----------------------+------------------------------+
+|top_VGA_Lenna | u_sobel_filter/line1_reg | Implied   | 1 K x 4              | RAM128X1S x 4	RAM256X1S x 8	 | 
++--------------+--------------------------+-----------+----------------------+------------------------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1268.227 ; gain = 164.633
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1293.406 ; gain = 189.812
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping	Report
++--------------+--------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name   | RTL Object               | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++--------------+--------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|top_VGA_Lenna | u_sobel_filter/line2_reg | 0 K x 4(READ_FIRST)    | W | R |                        |   |   | Port A           | 1      | 0      | 
++--------------+--------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+
+Distributed RAM: Final Mapping	Report
++--------------+--------------------------+-----------+----------------------+------------------------------+
+|Module Name   | RTL Object               | Inference | Size (Depth x Width) | Primitives                   | 
++--------------+--------------------------+-----------+----------------------+------------------------------+
+|top_VGA_Lenna | u_sobel_filter/line1_reg | Implied   | 1 K x 4              | RAM128X1S x 4	RAM256X1S x 8	 | 
++--------------+--------------------------+-----------+----------------------+------------------------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_8 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_9 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_10 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_12 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_13 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_14 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_15 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_1__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_2__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_3__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_4__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_7__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_8__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_9__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_10__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_12__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_13__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_14__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_imgLenna/u_imgRom/data_reg_1_15__0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_sobel_filter/line2_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1299.078 ; gain = 195.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1305.801 ; gain = 202.207
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1305.801 ; gain = 202.207
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1305.801 ; gain = 202.207
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1305.801 ; gain = 202.207
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1305.852 ; gain = 202.258
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1305.852 ; gain = 202.258
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++--------------+-----------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name   | RTL Name                    | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++--------------+-----------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|top_VGA_Lenna | u_sobel_filter/o_h_sync_reg | 5      | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|top_VGA_Lenna | u_sobel_filter/o_v_sync_reg | 5      | 1     | YES          | NO                 | YES               | 1      | 0       | 
++--------------+-----------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------+------+
+|      |Cell      |Count |
++------+----------+------+
+|1     |BUFG      |     1|
+|2     |CARRY4    |    26|
+|3     |LUT1      |     9|
+|4     |LUT2      |    93|
+|5     |LUT3      |    39|
+|6     |LUT4      |    31|
+|7     |LUT5      |    45|
+|8     |LUT6      |    68|
+|9     |RAM128X1S |     4|
+|10    |RAM256X1S |     8|
+|11    |RAMB18E1  |     1|
+|12    |RAMB36E1  |    36|
+|48    |SRL16E    |     2|
+|49    |FDCE      |   116|
+|50    |FDPE      |     7|
+|51    |FDRE      |     5|
+|52    |IBUF      |    10|
+|53    |OBUF      |    14|
++------+----------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1305.852 ; gain = 202.258
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:14 ; elapsed = 00:00:20 . Memory (MB): peak = 1305.852 ; gain = 104.094
+Synthesis Optimization Complete : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1305.852 ; gain = 202.258
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 1317.883 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 75 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1317.883 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 12 instances were transformed.
+  RAM128X1S => RAM128X1S (MUXF7, RAMS64E(x2)): 4 instances
+  RAM256X1S => RAM256X1S (MUXF7(x2), MUXF8, RAMS64E(x4)): 8 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+65 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:24 ; elapsed = 00:00:26 . Memory (MB): peak = 1317.883 ; gain = 214.289
+INFO: [Common 17-1381] The checkpoint 'D:/LeeSH/RTL/20261210_VGA_Lenna_GrayFilter_BinFilter/20261210_VGA_Lenna_GrayFilter_BinFilter.runs/synth_1/top_VGA_Lenna.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file top_VGA_Lenna_utilization_synth.rpt -pb top_VGA_Lenna_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 10 16:53:16 2026...
